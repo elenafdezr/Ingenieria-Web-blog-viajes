@@ -1,0 +1,241 @@
+/*Estilos generales del blog, incluidas las tipografías, los colores, la navegación, las tarjetas, los botones y la ficha de detalle*/
+
+:root {
+  --fondo: #faf8f2;
+  --blanco: #ffffff;
+  --texto: #202c27;
+  --texto-secundario: #4b5e55;
+  --verde: #174536;
+  --verde-oscuro: #103429;
+  --verde-claro: #e6efe7;
+  --borde: #c4cec6;
+  --radio: 16px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--fondo);
+  color: var(--texto);
+  font-family: system-ui, sans-serif;
+  line-height: 1.6;
+}
+
+a {
+  color: var(--verde);
+}
+
+a:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 3px solid #a34a24;
+  outline-offset: 3px;
+}
+
+.contenedor {
+  width: min(100% - 2rem, 70rem);
+  margin-inline: auto;
+}
+
+.cabecera {
+  background: var(--blanco);
+  border-bottom: 1px solid var(--borde);
+}
+
+.cabecera-interior,
+.marca,
+.menu {
+  display: flex;
+  align-items: center;
+}
+
+.cabecera-interior {
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.5rem;
+  padding-block: 0.75rem;
+}
+
+.marca {
+  gap: 0.75rem;
+  font-size: 1.125rem;
+  font-weight: 750;
+  text-decoration: none;
+}
+
+.marca img {
+  object-fit: contain;
+}
+
+.menu {
+  flex-wrap: wrap;
+  gap: 0.5rem 1.25rem;
+}
+
+.menu a {
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.menu a:hover,
+.menu a[aria-current="page"] {
+  text-decoration: underline;
+  text-underline-offset: 0.25em;
+}
+
+.portada {
+  background: linear-gradient(120deg, var(--verde-oscuro), var(--verde));
+  color: var(--blanco);
+}
+
+.portada-interior {
+  padding-block: clamp(3rem, 8vw, 6rem);
+}
+
+.portada h1 {
+  max-width: 16ch;
+  margin: 0;
+  font-size: clamp(2.5rem, 6vw, 4.5rem);
+  line-height: 1.05;
+  letter-spacing: -0.035em;
+}
+
+.portada p {
+  max-width: 42ch;
+  margin: 1rem 0 1.5rem;
+  font-size: 1.125rem;
+}
+
+.boton {
+  display: inline-block;
+  padding: 0.7rem 1.1rem;
+  border-radius: 0.6rem;
+  background: var(--blanco);
+  color: var(--verde-oscuro);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.boton:hover {
+  background: var(--verde-claro);
+}
+
+.seccion-destinos {
+  padding-block: 2.5rem 4rem;
+}
+
+.seccion-destinos h2 {
+  margin: 0 0 1rem;
+  font-size: 2rem;
+  line-height: 1.2;
+}
+
+.controles {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.campo {
+  display: grid;
+  gap: 0.35rem;
+}
+
+.campo label {
+  font-weight: 650;
+}
+
+.campo input,
+.campo select {
+  width: 100%;
+  min-height: 2.75rem;
+  padding: 0.55rem 0.75rem;
+  border: 1px solid var(--borde);
+  border-radius: 0.5rem;
+  background: var(--blanco);
+  color: var(--texto);
+  font: inherit;
+}
+
+.lista-destinos {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+.tarjeta-destino {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid var(--borde);
+  border-radius: var(--radio);
+  background: var(--blanco);
+}
+
+.tarjeta-imagen {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+}
+
+.tarjeta-imagen--ejemplo {
+  display: grid;
+  place-items: center;
+  background: var(--verde-claro);
+  color: var(--verde);
+  font-size: 1.75rem;
+  font-weight: 750;
+}
+
+.tarjeta-contenido {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.5rem;
+  padding: 1.125rem;
+}
+
+.tarjeta-categoria,
+.tarjeta-titulo,
+.tarjeta-resumen {
+  margin: 0;
+}
+
+.tarjeta-categoria {
+  color: var(--verde);
+  font-size: 0.875rem;
+  font-weight: 700;
+}
+
+.tarjeta-titulo {
+  font-size: 1.35rem;
+  line-height: 1.2;
+}
+
+.tarjeta-resumen {
+  color: var(--texto-secundario);
+}
+
+.tarjeta-enlace {
+  margin-top: auto;
+  padding-top: 0.5rem;
+  font-weight: 700;
+  text-underline-offset: 0.2em;
+}
+
+.pie {
+  padding-block: 1.125rem;
+  border-top: 1px solid var(--borde);
+  background: var(--blanco);
+  color: var(--texto-secundario);
+}
+
+.pie p {
+  margin: 0;
+}

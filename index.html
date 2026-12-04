@@ -1,1 +1,80 @@
 <!--pagina principal-->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explora destinos y encuentra ideas para tu próximo viaje.">
+  <title>Blog de viajes</title>
+  <link rel="icon" href="img/favicon.ico">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <header class="cabecera">
+    <div class="contenedor cabecera-interior">
+      <a class="marca" href="index.html">
+        <img src="img/logo.png" alt="" width="44" height="44">
+        <span>Blog de viajes</span>
+      </a>
+
+      <nav class="menu" aria-label="Navegación principal">
+        <a href="index.html" aria-current="page">Inicio</a>
+        <a href="#destinos">Destinos</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="portada" aria-labelledby="titulo-portada">
+      <div class="contenedor portada-interior">
+        <h1 id="titulo-portada">¿Adónde quieres viajar?</h1>
+        <p>Descubre ciudades, rutas de naturaleza y escapadas junto al mar.</p>
+        <a class="boton" href="#destinos">Explorar destinos</a>
+      </div>
+    </section>
+
+    <section class="contenedor seccion-destinos" id="destinos" aria-labelledby="titulo-destinos">
+      <h2 id="titulo-destinos">Destinos</h2>
+
+      <div class="controles">
+        <div class="campo">
+          <label for="buscador">Buscar por nombre</label>
+          <input type="search" id="buscador" placeholder="Ej. Lisboa">
+        </div>
+
+        <div class="campo">
+          <label for="filtro-categoria">Categoría</label>
+          <select id="filtro-categoria">
+            <option value="">Todas las categorías</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="lista-destinos" id="lista-destinos">
+        <!-- Tarjeta de ejemplo. JavaScript sustituirá su contenido por los destinos del JSON. -->
+        <article class="tarjeta-destino">
+          <div class="tarjeta-imagen tarjeta-imagen--ejemplo" aria-hidden="true">
+            Lisboa
+          </div>
+          <div class="tarjeta-contenido">
+            <p class="tarjeta-categoria">Ciudad</p>
+            <h3 class="tarjeta-titulo">Lisboa</h3>
+            <p class="tarjeta-resumen">
+              Recorre Alfama, visita sus miradores y pasea junto al Tajo.
+            </p>
+            <!-- El enlace funcionará al conectar la ficha con el destino de ID 1. -->
+            <a class="tarjeta-enlace" href="destino.html?id=1">Ver ficha de Lisboa</a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <p>Blog de viajes · Proyecto final de Ingeniería Web</p>
+    </div>
+  </footer>
+</body>
+</html>
