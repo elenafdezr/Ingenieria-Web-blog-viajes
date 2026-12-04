@@ -5,6 +5,7 @@
             "titulo": "Kioto",
             "categoria": "Cultura",
             "resumen": "Antigua capital imperial de Japón, famosa por sus templos milenarios, bosques de bambú y barrios tradicionales de geishas.",
+            "descripcion": "Kioto conserva como ninguna otra ciudad la esencia del Japón tradicional. A lo largo de sus calles de madera y jardines zen se esconden más de mil templos budistas y santuarios sintoístas, entre los que destacan el Pabellón Dorado (Kinkaku-ji) y los miles de torii rojos de Fushimi Inari.\n\nAl caer la tarde, el barrio de Gion cobra vida con farolillos encendidos, casas de té centenarias y restaurantes de cocina kaiseki. Pasear al amanecer por el bosque de bambú de Arashiyama o cruzar el río Kamo en primavera permite entender por qué esta ciudad sigue cautivando a viajeros de todo el mundo.",
             "imagen": "img/destinos/kioto.jpg"
         },
         {
@@ -12,6 +13,7 @@
             "titulo": "Roma",
             "categoria": "Cultura",
             "resumen": "Un museo al aire libre donde el Coliseo, las plazas barrocas y la gastronomía italiana conviven en cada esquina.",
+            "descripcion": "Caminar por Roma es recorrer casi tres mil años de historia a cielo abierto. Desde la majestuosidad del Coliseo y el Foro Romano hasta la cúpula perfecta del Panteón, cada plaza y cada callejón guarda vestigios de un imperio que moldeó la cultura europea.\n\nMás allá de sus grandes monumentos y los tesoros del Vaticano, la verdadera magia de la Ciudad Eterna se disfruta sin prisas: tomando un espresso en una barra local, perdiéndose por las callejuelas empedradas del Trastevere y cenando una auténtica pasta cacio e pepe en una terraza al atardecer.",
             "imagen": "img/destinos/roma.jpg"
         },
         {
@@ -19,6 +21,7 @@
             "titulo": "Reikiavik",
             "categoria": "Naturaleza",
             "resumen": "La capital más septentrional del mundo, puerta de entrada a géiseres, glaciares, aguas termales y auroras boreales.",
+            "descripcion": "Reikiavik combina el ambiente acogedor de una pequeña ciudad nórdica con una escena creativa y gastronómica sorprendente. Sus casas de fachadas coloridas, la imponente iglesia Hallgrímskirkja y su puerto antiguo se recorren fácilmente a pie mientras se respira el aire puro del Atlántico Norte.\n\nSu mayor atractivo reside en ser la base perfecta para explorar la naturaleza salvaje de Islandia. A poca distancia se extienden las rutas del Círculo Dorado, cascadas monumentales, campos de lava, piscinas geotermales al aire libre y, durante los meses de invierno, el espectáculo inolvidable de las auroras boreales.",
             "imagen": "img/destinos/reikiavik.jpg"
         },
         {
@@ -26,6 +29,7 @@
             "titulo": "Cusco",
             "categoria": "Naturaleza",
             "resumen": "Corazón del antiguo Imperio Inca en los Andes peruanos, punto de partida imprescindible hacia el Valle Sagrado y Machu Picchu.",
+            "descripcion": "Situada a más de 3.300 metros de altitud, Cusco sorprende por la fusión única entre su pasado inca y su arquitectura colonial. En su centro histórico, declarado Patrimonio de la Humanidad, los muros de piedra perfectamente ensamblados sirven de base a iglesias, plazas y casonas con balcones de madera tallada.\n\nRodeada de cumbres andinas, la ciudad es la puerta de acceso al Valle Sagrado, a las terrazas agrícolas de Moray y a la mítica ciudadela de Machu Picchu. Sus mercados tradicionales, textiles coloridos y una gastronomía andina de primer nivel completan una experiencia inolvidable.",
             "imagen": "img/destinos/cusco.jpg"
         },
         {
@@ -33,6 +37,7 @@
             "titulo": "Nueva York",
             "categoria": "Urbano",
             "resumen": "Metrópoli vibrante de rascacielos icónicos, museos de referencia mundial, teatros en Broadway y barrios llenos de contrastes.",
+            "descripcion": "Nueva York es una ciudad que parece sacada del cine en cada esquina. Desde las luces incesantes de Times Square y los miradores de sus rascacielos hasta la calma verde de Central Park, la Gran Manzana ofrece una energía difícil de igualar en cualquier otra parte del planeta.\n\nCada uno de sus cinco distritos tiene personalidad propia: el arte y las boutiques del SoHo, el puente de Brooklyn al atardecer, la diversidad culinaria de Queens o los clubes de jazz de Harlem. Es un destino inagotable donde siempre hay una exposición, un musical o un nuevo barrio por descubrir.",
             "imagen": "img/destinos/nueva-york.jpg"
         },
         {
@@ -40,6 +45,7 @@
             "titulo": "Seúl",
             "categoria": "Urbano",
             "resumen": "Fusión perfecta entre palacios históricos, tecnología punta, mercados nocturnos de comida callejera y una vida urbana incesante.",
+            "descripcion": "Seúl deslumbra por su capacidad para unir tradición y vanguardia en un mismo horizonte. En cuestión de minutos es posible pasar de la serenidad del palacio Gyeongbokgung y las casas tradicionales de Bukchon Hanok Village a los rascacielos iluminados y cafeterías temáticas de Gangnam o Hongdae.\n\nLa vida en la capital surcoreana gira también en torno a su gastronomía y su ritmo nocturno. Mercados como Gwangjang invitan a probar platos locales recién hechos, mientras que el arroyo Cheonggyecheon y el monte Namsan ofrecen respiros panorámicos sobre una de las metrópolis más dinámicas de Asia.",
             "imagen": "img/destinos/seul.jpg"
         },
         {
@@ -47,6 +53,7 @@
             "titulo": "Lisboa",
             "categoria": "Costa",
             "resumen": "Ciudad luminosa de colinas, tranvías amarillos, miradores sobre el río Tajo y playas atlánticas a pocos minutos del centro.",
+            "descripcion": "Lisboa enamora a primera vista por su luz atlántica, sus fachadas cubiertas de azulejos y el traqueteo del icónico tranvía 28 subiendo por sus cuestas. Barrios como Alfama, Chiado y Bairro Alto mezclan historia marítima, miradores panorámicos y el sonido melancólico del fado al anochecer.\n\nAdemás de su encanto urbano y los célebres pasteles de Belém, la capital portuguesa permite escapar al mar con facilidad. A menos de media hora en tren se extienden las playas de Cascais y la costa de Caparica, ideales para combinar cultura, gastronomía y brisa oceánica en un mismo viaje.",
             "imagen": "img/destinos/lisboa.jpg"
         },
         {
@@ -54,6 +61,7 @@
             "titulo": "Sídney",
             "categoria": "Costa",
             "resumen": "Famosa por su icónica Ópera junto a la bahía, su ambiente relajado y playas legendarias como Bondi Beach.",
+            "descripcion": "Sídney gira en torno a una de las bahías más espectaculares del mundo, presidida por las velas blancas de su Casa de la Ópera y el imponente puente del puerto. Moverse en ferri entre sus embarcaderos es la mejor forma de apreciar el perfil moderno de la ciudad y sus parques frente al agua.\n\nSu estilo de vida al aire libre alcanza su máxima expresión en la costa. Desde el famoso paseo costero que une Bondi Beach con Coogee hasta las aguas tranquilas de Manly, la ciudad invita a disfrutar del surf, el sol y una escena gastronómica cosmopolita junto al Pacífico.",
             "imagen": "img/destinos/sidney.jpg"
         },
         {
@@ -61,6 +69,7 @@
             "titulo": "Marrakech",
             "categoria": "Cultura",
             "resumen": "Ciudad vibrante de zocos coloridos, palacios históricos, jardines exuberantes y el inconfundible bullicio de la plaza Jemaa el-Fna.",
+            "descripcion": "Marrakech es un festín para los sentidos desde el primer paso dentro de su medina amurallada. Sus callejuelas laberínticas están llenas de zocos artesanales, aromas a especias, lámparas de metal calado y riads escondidos que ofrecen un oasis de silencio tras puertas discretas.\n\nEntre sus visitas imprescindibles destacan el palacio de la Bahía, la madrasa Ben Youssef y el jardín Majorelle con su característico azul intenso. Al caer la noche, la plaza Jemaa el-Fna se transforma en un gran teatro al aire libre repleto de músicos, narradores y puestos de comida tradicional.",
             "imagen": "img/destinos/marrakech.jpg"
         }
     ]

@@ -247,3 +247,65 @@ select:focus-visible {
 .pie p {
   margin: 0;
 }
+
+.cabecera-interior a {
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.cabecera-interior a:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.25em;
+}
+
+.ficha-destino {
+  width: min(100% - 2rem, 52rem);
+  margin: 2.5rem auto 4rem;
+  padding: clamp(1.25rem, 4vw, 2.5rem);
+  border: 1px solid var(--borde);
+  border-radius: var(--radio);
+  background: var(--blanco);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1.25rem;
+}
+
+.badge {
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  border-radius: 999px;
+  background: var(--verde-claro);
+  color: var(--verde);
+  font-size: 0.875rem;
+  font-weight: 700;
+}
+
+.ficha-destino h1 {
+  margin: 0;
+  font-size: clamp(2rem, 5vw, 3rem);
+  line-height: 1.1;
+  letter-spacing: -0.025em;
+  color: var(--texto);
+}
+
+.ficha-imagen {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  object-position: center;
+  border-radius: calc(var(--radio) - 4px);
+  background: var(--verde-claro);
+  display: block;
+}
+
+.ficha-descripcion {
+  margin: 0;
+  max-width: 65ch;
+  font-size: 1.075rem;
+  color: var(--texto-secundario);
+}
+
+.ficha-destino a:hover {
+  background: var(--verde-oscuro);
+}

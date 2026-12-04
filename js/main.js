@@ -38,6 +38,7 @@ $(document).ready(function () {
     // extraccion
     $.getJSON("data/data.json")
         .done(function (data) {
+            
             // Extraer array de juegos
             const destinos = Array.isArray(data) ? data : (data.destinos);
             cargarDatos(destinos);
