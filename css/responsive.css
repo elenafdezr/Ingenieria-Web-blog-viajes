@@ -1,0 +1,25 @@
+/*Reglas para adaptar el menú, la cuadrícula de tarjetas y la ficha de detalle a móvil, tablet y ordenador.*/
+
+/* Tabletas */
+@media (max-width: 56rem) {
+  .lista-destinos {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Móviles */
+@media (max-width: 38rem) {
+  .cabecera-interior {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .controles,
+  .lista-destinos {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .seccion-destinos {
+    padding-block: 2rem 3rem;
+  }
+}
