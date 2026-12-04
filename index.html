@@ -2,19 +2,29 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+  <!-- meta -->
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Explora destinos y encuentra ideas para tu próximo viaje.">
   <title>Blog de viajes</title>
-  <link rel="icon" href="img/favicon.ico">
+
+  <!-- favicon -->
+  <link rel="apple-touch-icon" sizes="180x180" href="img/favicon_io/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="img/favicon_io/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="img/favicon_io/favicon-16x16.png">
+  <link rel="manifest" href="img/favicon_io/site.webmanifest">
+
+  <!-- style -->
   <link rel="stylesheet" href="css/styles.css">
   <link rel="stylesheet" href="css/responsive.css">
+
 </head>
 <body>
+
   <header class="cabecera">
     <div class="contenedor cabecera-interior">
       <a class="marca" href="index.html">
-        <img src="img/logo.png" alt="" width="44" height="44">
+        <img src="img/logo.jpg" alt="" width="44" height="44">
         <span>Blog de viajes</span>
       </a>
 
@@ -28,7 +38,7 @@
   <main>
     <section class="portada" aria-labelledby="titulo-portada">
       <div class="contenedor portada-interior">
-        <h1 id="titulo-portada">¿Adónde quieres viajar?</h1>
+        <h1 id="titulo-portada">¿A dónde quieres viajar?</h1>
         <p>Descubre ciudades, rutas de naturaleza y escapadas junto al mar.</p>
         <a class="boton" href="#destinos">Explorar destinos</a>
       </div>
@@ -52,7 +62,7 @@
       </div>
 
       <div class="lista-destinos" id="lista-destinos">
-        <!-- Tarjeta de ejemplo. JavaScript sustituirá su contenido por los destinos del JSON. -->
+        <!-- tarjeta de ejemplo. -->
         <article class="tarjeta-destino">
           <div class="tarjeta-imagen tarjeta-imagen--ejemplo" aria-hidden="true">
             Lisboa
@@ -63,7 +73,7 @@
             <p class="tarjeta-resumen">
               Recorre Alfama, visita sus miradores y pasea junto al Tajo.
             </p>
-            <!-- El enlace funcionará al conectar la ficha con el destino de ID 1. -->
+            <!-- enlace -->
             <a class="tarjeta-enlace" href="destino.html?id=1">Ver ficha de Lisboa</a>
           </div>
         </article>
@@ -76,5 +86,11 @@
       <p>Blog de viajes · Proyecto final de Ingeniería Web</p>
     </div>
   </footer>
+
+      <!-- Scripts -->
+    <link rel="stylesheet" href="https://code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/ui/1.13.2/jquery-ui.min.js"></script>
+    <script src="js/main.js"></script>
 </body>
 </html>

@@ -183,6 +183,14 @@ select:focus-visible {
   object-fit: cover;
 }
 
+.tarjeta-imagen img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
 .tarjeta-imagen--ejemplo {
   display: grid;
   place-items: center;

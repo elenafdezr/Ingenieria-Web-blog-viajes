@@ -1,0 +1,67 @@
+{
+    "destinos": [
+        {
+            "id": 1,
+            "titulo": "Kioto",
+            "categoria": "Cultura",
+            "resumen": "Antigua capital imperial de Japón, famosa por sus templos milenarios, bosques de bambú y barrios tradicionales de geishas.",
+            "imagen": "img/destinos/kioto.jpg"
+        },
+        {
+            "id": 2,
+            "titulo": "Roma",
+            "categoria": "Cultura",
+            "resumen": "Un museo al aire libre donde el Coliseo, las plazas barrocas y la gastronomía italiana conviven en cada esquina.",
+            "imagen": "img/destinos/roma.jpg"
+        },
+        {
+            "id": 3,
+            "titulo": "Reikiavik",
+            "categoria": "Naturaleza",
+            "resumen": "La capital más septentrional del mundo, puerta de entrada a géiseres, glaciares, aguas termales y auroras boreales.",
+            "imagen": "img/destinos/reikiavik.jpg"
+        },
+        {
+            "id": 4,
+            "titulo": "Cusco",
+            "categoria": "Naturaleza",
+            "resumen": "Corazón del antiguo Imperio Inca en los Andes peruanos, punto de partida imprescindible hacia el Valle Sagrado y Machu Picchu.",
+            "imagen": "img/destinos/cusco.jpg"
+        },
+        {
+            "id": 5,
+            "titulo": "Nueva York",
+            "categoria": "Urbano",
+            "resumen": "Metrópoli vibrante de rascacielos icónicos, museos de referencia mundial, teatros en Broadway y barrios llenos de contrastes.",
+            "imagen": "img/destinos/nueva-york.jpg"
+        },
+        {
+            "id": 6,
+            "titulo": "Seúl",
+            "categoria": "Urbano",
+            "resumen": "Fusión perfecta entre palacios históricos, tecnología punta, mercados nocturnos de comida callejera y una vida urbana incesante.",
+            "imagen": "img/destinos/seul.jpg"
+        },
+        {
+            "id": 7,
+            "titulo": "Lisboa",
+            "categoria": "Costa",
+            "resumen": "Ciudad luminosa de colinas, tranvías amarillos, miradores sobre el río Tajo y playas atlánticas a pocos minutos del centro.",
+            "imagen": "img/destinos/lisboa.jpg"
+        },
+        {
+            "id": 8,
+            "titulo": "Sídney",
+            "categoria": "Costa",
+            "resumen": "Famosa por su icónica Ópera junto a la bahía, su ambiente relajado y playas legendarias como Bondi Beach.",
+            "imagen": "img/destinos/sidney.jpg"
+        },
+        {
+            "id": 9,
+            "titulo": "Marrakech",
+            "categoria": "Cultura",
+            "resumen": "Ciudad vibrante de zocos coloridos, palacios históricos, jardines exuberantes y el inconfundible bullicio de la plaza Jemaa el-Fna.",
+            "imagen": "img/destinos/marrakech.jpg"
+        }
+    ]
+}
