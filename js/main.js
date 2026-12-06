@@ -2,8 +2,8 @@ $(document).ready(function () {
 
     function cargarDatos(destinos){
 
-        const $contenedor = $('#lista-destinos')
-        $contenedor.empty()
+        const contenedor = $('#lista-destinos')
+        contenedor.empty()
 
         $.each(destinos, function (index, destino) {
 
@@ -32,7 +32,7 @@ $(document).ready(function () {
                             </article>
                         `
 
-                $contenedor.append(destinoHTML)
+                contenedor.append(destinoHTML)
         })};
 
     // extraccion
