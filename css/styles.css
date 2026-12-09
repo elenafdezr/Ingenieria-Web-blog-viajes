@@ -38,8 +38,14 @@ select:focus-visible {
 .contenedor {
   width: min(100% - 2rem, 70rem);
   margin-inline: auto;
+  
 }
 
+.contenedor2 {
+  width: min(100% - 2rem, 70rem);
+  margin-inline: auto;
+  
+}
 .cabecera {
   background: var(--blanco);
   border-bottom: 1px solid var(--borde);
