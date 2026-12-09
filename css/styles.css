@@ -93,12 +93,18 @@ select:focus-visible {
 }
 
 .portada {
-  background: linear-gradient(120deg, var(--verde-oscuro), var(--verde));
+  background-color: var(--verde-oscuro);
+  background-image:
+    linear-gradient(90deg, rgba(10, 38, 29, 0.94), rgba(10, 38, 29, 0.78) 42%, rgba(10, 38, 29, 0.14)),
+    url("../img/destinos/lisboa.jpg");
+  background-position: center 52%;
+  background-size: cover;
   color: var(--blanco);
+
 }
 
 .portada-interior {
-  padding-block: clamp(3rem, 8vw, 6rem);
+  padding-block: clamp(4rem, 10vw, 9rem);
 }
 
 .portada h1 {
@@ -253,14 +259,152 @@ select:focus-visible {
 }
 
 .pie {
-  padding-block: 1.125rem;
-  border-top: 1px solid var(--borde);
-  background: var(--blanco);
-  color: var(--texto-secundario);
+  padding-block: 2rem;
+  background: var(--verde);
+  color: var(--verde-claro);
+}
+
+.pie-interior,
+.redes {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+}
+
+.pie-interior {
+  justify-content: space-between;
 }
 
 .pie p {
+  margin: 0.25rem 0 0;
+}
+
+.pie a {
+  color: var(--blanco);
+}
+
+.pie a:focus-visible {
+  outline-color: var(--blanco);
+}
+
+.pie-marca {
+  font-size: 1.15rem;
+  font-weight: 750;
+}
+
+.redes a {
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border: 1px solid var(--verde-claro);
+  border-radius: 50%;
+  font-size: 1.25rem;
+  font-weight: 750;
+  text-decoration: none;
+}
+
+.redes a:hover {
+  background: var(--verde-claro);
+  color: var(--verde-oscuro);
+}
+
+.icono-instagram {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 1.15rem;
+  height: 1.15rem;
+  border: 2px solid currentColor;
+  border-radius: 0.35rem;
+}
+
+.icono-instagram::before,
+.icono-instagram::after {
+  content: "";
+  border-radius: 50%;
+}
+
+.icono-instagram::before {
+  width: 0.32rem;
+  height: 0.32rem;
+  border: 1.5px solid currentColor;
+}
+
+.icono-instagram::after {
+  position: absolute;
+  top: 2px;
+  right: 2px;
+  width: 2px;
+  height: 2px;
+  background: currentColor;
+}
+
+.comentarios {
+  max-width: 46rem;
+  margin-bottom: 4rem;
+  padding: clamp(1.25rem, 4vw, 2.5rem);
+  border: 1px solid var(--borde);
+  border-radius: var(--radio);
+  background: var(--blanco);
+}
+
+.comentarios h2 {
   margin: 0;
+}
+
+.comentarios-formulario {
+  display: grid;
+  gap: 1rem;
+}
+
+.comentarios-formulario p {
+  margin: 0;
+  color: var(--texto-secundario);
+  font-size: 0.9rem;
+}
+
+.comentarios-formulario textarea {
+  width: 100%;
+  padding: 0.55rem 0.75rem;
+  border: 1px solid var(--borde);
+  border-radius: 0.5rem;
+  background: var(--blanco);
+  color: var(--texto);
+  font: inherit;
+  resize: vertical;
+}
+
+.comentario-boton {
+  justify-self: start;
+  border: 0;
+  background: var(--verde);
+  color: var(--blanco);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.comentario-boton:hover {
+  background: var(--verde-oscuro);
+}
+
+.lista-comentarios {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.lista-comentarios li {
+  padding-block: 1rem;
+  border-top: 1px solid var(--borde);
+  overflow-wrap: anywhere;
+}
+
+.lista-comentarios p {
+  margin: 0.25rem 0 0;
+  white-space: pre-wrap;
 }
 
 .cabecera-interior a {
