@@ -31,6 +31,7 @@
       <nav class="menu" aria-label="Navegación principal">
         <a href="index.html" aria-current="page">Inicio</a>
         <a href="#destinos">Destinos</a>
+        <a href="#comentarios">Comentarios</a>
       </nav>
     </div>
   </header>
@@ -79,16 +80,49 @@
         </article>
       </div>
     </section>
+    <section class="contenedor comentarios" id="comentarios" aria-labelledby="titulo-comentarios">
+    <h2 id="titulo-comentarios">Comentarios</h2>
+    <p>Comparte una recomendación o cuéntanos qué destino te gustaría visitar.</p>
+
+    <form class="comentarios-formulario" id="formulario-comentarios" aria-describedby="ayuda-comentarios">
+      <div class="campo">
+        <label for="nombre-comentario">Nombre</label>
+        <input id="nombre-comentario" name="nombre" maxlength="60" required>
+      </div>
+
+      <div class="campo">
+        <label for="texto-comentario">Comentario</label>
+        <textarea id="texto-comentario" name="comentario" rows="4" maxlength="500" required></textarea>
+      </div>
+
+      <p id="ayuda-comentarios">Los comentarios se guardan en este navegador. Máximo 500 caracteres.</p>
+      <button class="boton comentario-boton" type="submit">Guardar comentario</button>
+    </form>
+
+    <p id="estado-comentarios" role="status"></p>
+    <p id="comentarios-vacios">Todavía no hay comentarios en este navegador.</p>
+    <ul class="lista-comentarios" id="lista-comentarios" aria-label="Comentarios guardados"></ul>
+  </section>
   </main>
 
   <footer class="pie">
-    <div class="contenedor">
-      <p>Blog de viajes</p>
-      <p>&copy; 2026</p>
-    </div>
-    <div class="contenedor2">
-      <p></p>
-      
+    <div class="contenedor pie-interior">
+      <div>
+        <a class="pie-marca" href="index.html">Blog de viajes</a>
+        <p>© 2026</p>
+      </div>
+
+      <nav class="redes" aria-label="Redes sociales">
+        <a href="https://www.instagram.com/" aria-label="Instagram" title="Instagram">
+          <span class="icono-instagram" aria-hidden="true"></span>
+        </a>
+        <a href="https://www.facebook.com/" aria-label="Facebook" title="Facebook">
+          <span aria-hidden="true">f</span>
+        </a>
+        <a href="https://x.com/" aria-label="X (Twitter)" title="X (Twitter)">
+          <span aria-hidden="true">𝕏</span>
+        </a>
+      </nav>
     </div>
   </footer>
 
@@ -98,5 +132,6 @@
     <script src="https://code.jquery.com/ui/1.13.2/jquery-ui.min.js"></script>
     <script src="js/main.js"></script>
     <script src= "js/filtros.js"></script>
+    <script src="js/comentarios.js"></script>
 </body>
 </html>

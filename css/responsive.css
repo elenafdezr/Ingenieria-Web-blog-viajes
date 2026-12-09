@@ -9,6 +9,11 @@
 
 /* Móviles */
 @media (max-width: 38rem) {
+  .portada {
+  background-image:
+    linear-gradient(rgba(10, 38, 29, 0.78), rgba(10, 38, 29, 0.84)),    
+     url("../img/destinos/lisboa.jpg");
+  }
   .cabecera-interior {
     align-items: flex-start;
     flex-direction: column;
