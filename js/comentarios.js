@@ -6,12 +6,20 @@ const mensajeVacio = document.querySelector("#comentarios-vacios");
 const estadoComentarios = document.querySelector("#estado-comentarios");
 const claveComentarios = "blog-viajes-comentarios";
 
+// 1. leer
+const destinoId = new URLSearchParams(window.location.search).get("id");
+
 let comentarios = [];
 
 function mostrarComentarios() {
   listaComentarios.replaceChildren();
 
-  for (const comentario of comentarios) {
+  // 2. filtro
+  const comentariosDelDestino = comentarios.filter(
+    (comentario) => comentario.destino === destinoId
+  );
+
+  for (const comentario of comentariosDelDestino) {
     const elemento = document.createElement("li");
     const autor = document.createElement("strong");
     const texto = document.createElement("p");
@@ -22,7 +30,7 @@ function mostrarComentarios() {
     listaComentarios.append(elemento);
   }
 
-  mensajeVacio.hidden = comentarios.length > 0;
+  mensajeVacio.hidden = comentariosDelDestino.length > 0;
 }
 
 try {
@@ -30,7 +38,9 @@ try {
 
   if (Array.isArray(guardados)) {
     comentarios = guardados.filter((item) =>
-      typeof item?.nombre === "string" && typeof item.texto === "string"
+      typeof item?.destino === "string" &&
+      typeof item.nombre === "string" &&
+      typeof item.texto === "string"
     );
   }
 } catch {
@@ -42,6 +52,11 @@ mostrarComentarios();
 formulario.addEventListener("submit", (evento) => {
   evento.preventDefault();
 
+  if (!destinoId) {
+    estadoComentarios.textContent = "No se ha identificado el destino.";
+    return;
+  }
+
   const nombre = formulario.elements.nombre.value.trim();
   const texto = formulario.elements.comentario.value.trim();
 
@@ -50,7 +65,8 @@ formulario.addEventListener("submit", (evento) => {
     return;
   }
 
-  const actualizados = [{ nombre, texto }, ...comentarios];
+  // 3. save
+  const actualizados = [{ destino: destinoId, nombre, texto }, ...comentarios];
 
   try {
     localStorage.setItem(claveComentarios, JSON.stringify(actualizados));
