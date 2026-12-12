@@ -14,7 +14,7 @@
         });
 
         // rellenar
-            document.title = `${destino.titulo} | Blog de viajes`;
+            document.title = `${destino.titulo} | TripAide`;
 
             $("#destino-categoria").text(destino.categoria);
             $("#destino-nombre").text(destino.titulo);
