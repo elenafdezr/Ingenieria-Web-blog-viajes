@@ -463,6 +463,7 @@ select:focus-visible {
   max-width: 65ch;
   font-size: 1.075rem;
   color: var(--texto-secundario);
+  white-space: pre-line;
 }
 
 .ficha-destino a:hover {

@@ -7,7 +7,7 @@ const estadoComentarios = document.querySelector("#estado-comentarios");
 const claveComentarios = "blog-viajes-comentarios";
 
 // 1. leer
-const destinoId = new URLSearchParams(window.location.search).get("id");
+const destinoId = new URLSearchParams(window.location.search).get("id") || "general";
 
 let comentarios = [];
 
